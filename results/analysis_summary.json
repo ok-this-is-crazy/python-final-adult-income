@@ -1,0 +1,439 @@
+{
+  "source": {
+    "page": "https://archive.ics.uci.edu/dataset/2/adult",
+    "zip_url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+    "doi": "https://doi.org/10.24432/C5XW20",
+    "retrieved_on": "2026-12-28",
+    "sha256": {
+      "adult.zip": "7537312dd56c2b98035880805ce99e68183a30ee468aa5329d6df0fbb3cc21bb",
+      "adult.data": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+      "adult.test": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05",
+      "adult.names": "c248284c0b5de30c9e1958d6cdd168a34a654758b620e68f46aefa83fc0a576a"
+    }
+  },
+  "data_quality": {
+    "source_url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+    "raw_rows": 48842,
+    "raw_by_source": {
+      "test": 16281,
+      "train": 32561
+    },
+    "duplicate_rows_removed": 52,
+    "clean_rows": 48790,
+    "income_counts": {
+      "0": 37109,
+      "1": 11681
+    },
+    "income_high_rate": 0.23941381430621028,
+    "missing_before_fill": {
+      "age": 0,
+      "fnlwgt": 0,
+      "education-num": 0,
+      "capital-gain": 0,
+      "capital-loss": 0,
+      "hours-per-week": 0,
+      "workclass": 2799,
+      "education": 0,
+      "marital-status": 0,
+      "occupation": 2809,
+      "relationship": 0,
+      "race": 0,
+      "sex": 0,
+      "native-country": 857
+    },
+    "feature_columns": [
+      "age",
+      "education-num",
+      "capital-gain",
+      "capital-loss",
+      "hours-per-week",
+      "workclass",
+      "marital-status",
+      "occupation",
+      "relationship",
+      "race",
+      "sex",
+      "native-country"
+    ]
+  },
+  "split_sizes": {
+    "train": 29274,
+    "validation": 9758,
+    "test": 9758
+  },
+  "eda": {
+    "overall_high_income_rate": 0.23941381430621028,
+    "income_distribution": {
+      "0": {
+        "count": 37109,
+        "share": 0.7605861856937897
+      },
+      "1": {
+        "count": 11681,
+        "share": 0.23941381430621028
+      }
+    },
+    "top_education_high_income": [
+      {
+        "education": "Prof-school",
+        "n": 834,
+        "high_income_rate": 0.7398081534772182,
+        "high_income_count": 617,
+        "education_num": 15.0
+      },
+      {
+        "education": "Doctorate",
+        "n": 594,
+        "high_income_rate": 0.7255892255892256,
+        "high_income_count": 431,
+        "education_num": 16.0
+      },
+      {
+        "education": "Masters",
+        "n": 2656,
+        "high_income_rate": 0.5493222891566265,
+        "high_income_count": 1459,
+        "education_num": 14.0
+      },
+      {
+        "education": "Bachelors",
+        "n": 8013,
+        "high_income_rate": 0.413203544240609,
+        "high_income_count": 3311,
+        "education_num": 13.0
+      }
+    ],
+    "bottom_education_high_income": [
+      {
+        "education": "11th",
+        "n": 1812,
+        "high_income_rate": 0.05077262693156733,
+        "high_income_count": 92,
+        "education_num": 7.0
+      },
+      {
+        "education": "1st-4th",
+        "n": 245,
+        "high_income_rate": 0.0326530612244898,
+        "high_income_count": 8,
+        "education_num": 2.0
+      },
+      {
+        "education": "Preschool",
+        "n": 81,
+        "high_income_rate": 0.012345679012345678,
+        "high_income_count": 1,
+        "education_num": 1.0
+      }
+    ],
+    "sex": [
+      {
+        "sex": "Male",
+        "n": 32614,
+        "high_income_rate": 0.3039185625804869,
+        "high_income_count": 9912
+      },
+      {
+        "sex": "Female",
+        "n": 16176,
+        "high_income_rate": 0.1093595450049456,
+        "high_income_count": 1769
+      }
+    ],
+    "race": [
+      {
+        "race": "Asian-Pac-Islander",
+        "n": 1517,
+        "high_income_rate": 0.26961107448912325,
+        "high_income_count": 409
+      },
+      {
+        "race": "White",
+        "n": 41714,
+        "high_income_rate": 0.2541353022965911,
+        "high_income_count": 10601
+      },
+      {
+        "race": "Other",
+        "n": 406,
+        "high_income_rate": 0.12315270935960591,
+        "high_income_count": 50
+      },
+      {
+        "race": "Black",
+        "n": 4683,
+        "high_income_rate": 0.12086269485372625,
+        "high_income_count": 566
+      },
+      {
+        "race": "Amer-Indian-Eskimo",
+        "n": 470,
+        "high_income_rate": 0.11702127659574468,
+        "high_income_count": 55
+      }
+    ],
+    "top_occupations": [
+      {
+        "occupation": "Exec-managerial",
+        "n": 6082,
+        "high_income_rate": 0.47780335415981584,
+        "high_income_count": 2906
+      },
+      {
+        "occupation": "Prof-specialty",
+        "n": 6165,
+        "high_income_rate": 0.45125709651257095,
+        "high_income_count": 2782
+      },
+      {
+        "occupation": "Armed-Forces",
+        "n": 15,
+        "high_income_rate": 0.3333333333333333,
+        "high_income_count": 5
+      },
+      {
+        "occupation": "Protective-serv",
+        "n": 982,
+        "high_income_rate": 0.3136456211812627,
+        "high_income_count": 308
+      },
+      {
+        "occupation": "Tech-support",
+        "n": 1445,
+        "high_income_rate": 0.2906574394463668,
+        "high_income_count": 420
+      },
+      {
+        "occupation": "Sales",
+        "n": 5501,
+        "high_income_rate": 0.2681330667151427,
+        "high_income_count": 1475
+      }
+    ],
+    "marital": [
+      {
+        "marital-status": "Married-civ-spouse",
+        "n": 22366,
+        "high_income_rate": 0.4461235804345882,
+        "high_income_count": 9978
+      },
+      {
+        "marital-status": "Married-AF-spouse",
+        "n": 37,
+        "high_income_rate": 0.3783783783783784,
+        "high_income_count": 14
+      },
+      {
+        "marital-status": "Divorced",
+        "n": 6630,
+        "high_income_rate": 0.10120663650075415,
+        "high_income_count": 671
+      },
+      {
+        "marital-status": "Married-spouse-absent",
+        "n": 627,
+        "high_income_rate": 0.09250398724082935,
+        "high_income_count": 58
+      }
+    ],
+    "spearman_with_income": {
+      "education-num": 0.3279788822972685,
+      "capital-gain": 0.2777622811674487,
+      "age": 0.2691281179370523,
+      "hours-per-week": 0.26816243792828737,
+      "capital-loss": 0.1382333383109249,
+      "fnlwgt": -0.005907514254208008
+    },
+    "education_rate_range": [
+      0.012345679012345678,
+      0.7398081534772182
+    ]
+  },
+  "models": {
+    "seed": 2026,
+    "cv_folds": 5,
+    "Majority baseline": {
+      "best_params": {},
+      "cv_pr_auc_mean": null,
+      "cv_pr_auc_std": null,
+      "validation_f1_at_threshold": 0.0,
+      "tuning_seconds": 0.0,
+      "metrics": {
+        "threshold": 0.5,
+        "roc_auc": 0.5,
+        "pr_auc": 0.23939331830293092,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.760606681697069,
+        "confusion_matrix": {
+          "tn": 7422,
+          "fp": 0,
+          "fn": 2336,
+          "tp": 0
+        }
+      }
+    },
+    "Logistic Regression": {
+      "best_params": {
+        "C": 1.0
+      },
+      "cv_pr_auc_mean": 0.7597652575234364,
+      "cv_pr_auc_std": 0.005121463023676953,
+      "validation_f1_at_threshold": 0.6880194607743766,
+      "tuning_seconds": 2.794388958998752,
+      "test_inference_seconds": 0.012716249999357387,
+      "metrics": {
+        "threshold": 0.6407462785490825,
+        "roc_auc": 0.9089189961443764,
+        "pr_auc": 0.7701815887507081,
+        "f1": 0.6978431767788752,
+        "precision": 0.6594285714285715,
+        "recall": 0.7410102739726028,
+        "balanced_accuracy": 0.8102787829038438,
+        "accuracy": 0.8463824554211928,
+        "confusion_matrix": {
+          "tn": 6528,
+          "fp": 894,
+          "fn": 605,
+          "tp": 1731
+        }
+      }
+    },
+    "Random Forest": {
+      "best_params": {
+        "max_depth": 16,
+        "max_features": 0.3,
+        "min_samples_leaf": 5
+      },
+      "cv_pr_auc_mean": 0.8047405399255239,
+      "cv_pr_auc_std": 0.0073119318310070685,
+      "validation_f1_at_threshold": 0.7088660658142947,
+      "tuning_seconds": 47.9549212919992,
+      "test_inference_seconds": 0.15749425000103656,
+      "metrics": {
+        "threshold": 0.643867897366099,
+        "roc_auc": 0.92151451580455,
+        "pr_auc": 0.8135466353329045,
+        "f1": 0.711772098868873,
+        "precision": 0.6968826907301067,
+        "recall": 0.7273116438356164,
+        "balanced_accuracy": 0.8138713972344345,
+        "accuracy": 0.8589874974379996,
+        "confusion_matrix": {
+          "tn": 6683,
+          "fp": 739,
+          "fn": 637,
+          "tp": 1699
+        }
+      }
+    },
+    "HistGradientBoosting": {
+      "best_params": {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_iter": 200,
+        "max_leaf_nodes": 15
+      },
+      "cv_pr_auc_mean": 0.8252795518877655,
+      "cv_pr_auc_std": 0.006401033441237267,
+      "validation_f1_at_threshold": 0.7319356808467331,
+      "tuning_seconds": 41.671860250000464,
+      "test_inference_seconds": 0.04605745799926808,
+      "metrics": {
+        "threshold": 0.6556699289171789,
+        "roc_auc": 0.9300342281185516,
+        "pr_auc": 0.831528555233281,
+        "f1": 0.7328614762386249,
+        "precision": 0.6945189727865082,
+        "recall": 0.7756849315068494,
+        "balanced_accuracy": 0.8341507384562001,
+        "accuracy": 0.8646238983398238,
+        "confusion_matrix": {
+          "tn": 6625,
+          "fp": 797,
+          "fn": 524,
+          "tp": 1812
+        }
+      }
+    },
+    "primary_model": "HistGradientBoosting",
+    "test_positive_rate": 0.23939331830293092,
+    "best_tree_for_interpretation": "HistGradientBoosting",
+    "subgroup_audit_model": "HistGradientBoosting",
+    "subgroup_metrics": [
+      {
+        "attribute": "sex",
+        "group": "Female",
+        "n": 3195,
+        "actual_positive_rate": 0.11236306729264475,
+        "predicted_positive_rate": 0.10735524256651018,
+        "recall_tpr": 0.6963788300835655,
+        "false_positive_rate": 0.032792665726375174,
+        "precision": 0.7288629737609329
+      },
+      {
+        "attribute": "sex",
+        "group": "Male",
+        "n": 6563,
+        "actual_positive_rate": 0.30123419168063387,
+        "predicted_positive_rate": 0.3452689318909036,
+        "recall_tpr": 0.7900859888720283,
+        "false_positive_rate": 0.15351068469254253,
+        "precision": 0.6893203883495146
+      },
+      {
+        "attribute": "race",
+        "group": "Amer-Indian-Eskimo",
+        "n": 97,
+        "actual_positive_rate": 0.13402061855670103,
+        "predicted_positive_rate": 0.16494845360824742,
+        "recall_tpr": 0.7692307692307693,
+        "false_positive_rate": 0.07142857142857142,
+        "precision": 0.625
+      },
+      {
+        "attribute": "race",
+        "group": "Asian-Pac-Islander",
+        "n": 304,
+        "actual_positive_rate": 0.23684210526315788,
+        "predicted_positive_rate": 0.2631578947368421,
+        "recall_tpr": 0.6805555555555556,
+        "false_positive_rate": 0.1336206896551724,
+        "precision": 0.6125
+      },
+      {
+        "attribute": "race",
+        "group": "Black",
+        "n": 892,
+        "actual_positive_rate": 0.12219730941704036,
+        "predicted_positive_rate": 0.10650224215246637,
+        "recall_tpr": 0.6055045871559633,
+        "false_positive_rate": 0.037037037037037035,
+        "precision": 0.6947368421052632
+      },
+      {
+        "attribute": "race",
+        "group": "Other",
+        "n": 66,
+        "actual_positive_rate": 0.12121212121212122,
+        "predicted_positive_rate": 0.12121212121212122,
+        "recall_tpr": 0.75,
+        "false_positive_rate": 0.034482758620689655,
+        "precision": 0.75
+      },
+      {
+        "attribute": "race",
+        "group": "White",
+        "n": 8399,
+        "actual_positive_rate": 0.25407786641266816,
+        "predicted_positive_rate": 0.2869389213001548,
+        "recall_tpr": 0.7877225866916588,
+        "false_positive_rate": 0.11636073423782921,
+        "precision": 0.6975103734439834
+      }
+    ]
+  },
+  "elapsed_seconds": 98.0740410829967
+}

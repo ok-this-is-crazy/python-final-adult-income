@@ -1,0 +1,188 @@
+{
+  "overall_high_income_rate": 0.23941381430621028,
+  "income_distribution": {
+    "0": {
+      "count": 37109,
+      "share": 0.7605861856937897
+    },
+    "1": {
+      "count": 11681,
+      "share": 0.23941381430621028
+    }
+  },
+  "top_education_high_income": [
+    {
+      "education": "Prof-school",
+      "n": 834,
+      "high_income_rate": 0.7398081534772182,
+      "high_income_count": 617,
+      "education_num": 15.0
+    },
+    {
+      "education": "Doctorate",
+      "n": 594,
+      "high_income_rate": 0.7255892255892256,
+      "high_income_count": 431,
+      "education_num": 16.0
+    },
+    {
+      "education": "Masters",
+      "n": 2656,
+      "high_income_rate": 0.5493222891566265,
+      "high_income_count": 1459,
+      "education_num": 14.0
+    },
+    {
+      "education": "Bachelors",
+      "n": 8013,
+      "high_income_rate": 0.413203544240609,
+      "high_income_count": 3311,
+      "education_num": 13.0
+    }
+  ],
+  "bottom_education_high_income": [
+    {
+      "education": "11th",
+      "n": 1812,
+      "high_income_rate": 0.05077262693156733,
+      "high_income_count": 92,
+      "education_num": 7.0
+    },
+    {
+      "education": "1st-4th",
+      "n": 245,
+      "high_income_rate": 0.0326530612244898,
+      "high_income_count": 8,
+      "education_num": 2.0
+    },
+    {
+      "education": "Preschool",
+      "n": 81,
+      "high_income_rate": 0.012345679012345678,
+      "high_income_count": 1,
+      "education_num": 1.0
+    }
+  ],
+  "sex": [
+    {
+      "sex": "Male",
+      "n": 32614,
+      "high_income_rate": 0.3039185625804869,
+      "high_income_count": 9912
+    },
+    {
+      "sex": "Female",
+      "n": 16176,
+      "high_income_rate": 0.1093595450049456,
+      "high_income_count": 1769
+    }
+  ],
+  "race": [
+    {
+      "race": "Asian-Pac-Islander",
+      "n": 1517,
+      "high_income_rate": 0.26961107448912325,
+      "high_income_count": 409
+    },
+    {
+      "race": "White",
+      "n": 41714,
+      "high_income_rate": 0.2541353022965911,
+      "high_income_count": 10601
+    },
+    {
+      "race": "Other",
+      "n": 406,
+      "high_income_rate": 0.12315270935960591,
+      "high_income_count": 50
+    },
+    {
+      "race": "Black",
+      "n": 4683,
+      "high_income_rate": 0.12086269485372625,
+      "high_income_count": 566
+    },
+    {
+      "race": "Amer-Indian-Eskimo",
+      "n": 470,
+      "high_income_rate": 0.11702127659574468,
+      "high_income_count": 55
+    }
+  ],
+  "top_occupations": [
+    {
+      "occupation": "Exec-managerial",
+      "n": 6082,
+      "high_income_rate": 0.47780335415981584,
+      "high_income_count": 2906
+    },
+    {
+      "occupation": "Prof-specialty",
+      "n": 6165,
+      "high_income_rate": 0.45125709651257095,
+      "high_income_count": 2782
+    },
+    {
+      "occupation": "Armed-Forces",
+      "n": 15,
+      "high_income_rate": 0.3333333333333333,
+      "high_income_count": 5
+    },
+    {
+      "occupation": "Protective-serv",
+      "n": 982,
+      "high_income_rate": 0.3136456211812627,
+      "high_income_count": 308
+    },
+    {
+      "occupation": "Tech-support",
+      "n": 1445,
+      "high_income_rate": 0.2906574394463668,
+      "high_income_count": 420
+    },
+    {
+      "occupation": "Sales",
+      "n": 5501,
+      "high_income_rate": 0.2681330667151427,
+      "high_income_count": 1475
+    }
+  ],
+  "marital": [
+    {
+      "marital-status": "Married-civ-spouse",
+      "n": 22366,
+      "high_income_rate": 0.4461235804345882,
+      "high_income_count": 9978
+    },
+    {
+      "marital-status": "Married-AF-spouse",
+      "n": 37,
+      "high_income_rate": 0.3783783783783784,
+      "high_income_count": 14
+    },
+    {
+      "marital-status": "Divorced",
+      "n": 6630,
+      "high_income_rate": 0.10120663650075415,
+      "high_income_count": 671
+    },
+    {
+      "marital-status": "Married-spouse-absent",
+      "n": 627,
+      "high_income_rate": 0.09250398724082935,
+      "high_income_count": 58
+    }
+  ],
+  "spearman_with_income": {
+    "education-num": 0.3279788822972685,
+    "capital-gain": 0.2777622811674487,
+    "age": 0.2691281179370523,
+    "hours-per-week": 0.26816243792828737,
+    "capital-loss": 0.1382333383109249,
+    "fnlwgt": -0.005907514254208008
+  },
+  "education_rate_range": [
+    0.012345679012345678,
+    0.7398081534772182
+  ]
+}
